@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.gcode
+*.bgcode
+!examples/demo.gcode
+bridge_graph.png
